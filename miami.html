@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bienvenue à Miami</title>
+    <style>
+        /* Styles généraux */
+        header {
+            position: relative;
+            height: 300px;
+            background-image: url('images/oceandrivenight.jpg');
+            background-size: cover;
+            background-position: center;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        header h1 {
+            color: white;
+            z-index: 1;
+            font-size: 100px;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #fdfefe;
+            margin: 10px;
+            padding: 0;
+        }
+
+        h2 {
+            font-size: 2rem;
+            color: coral;
+            text-shadow: 2px 2px #1cefdd;
+        }
+
+        .gallery {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 20px;
+            padding: 20px;
+        }
+
+        .gallery img {
+            width: 100%;
+            height: 300px;
+            border-radius: 10px;
+        }
+
+        .video-container {
+            position: relative;
+            padding-bottom: 56.25%;
+            padding-top: 30px;
+            height: 0;
+            overflow: hidden;
+        }
+
+        .video-container iframe {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+        }
+
+        .sommaire {
+            width: 300px;
+            padding: 15px;
+            background-color: #fea10b;
+            border: 2px solid #f69605;
+            border-radius: 10px;
+            box-shadow: 4px 4px 10px rgba(0, 0, 0, 0.2);
+        }
+
+        .sommaire h2 {
+            text-align: center;
+            color: #0eeb49;
+        }
+
+        .sommaire ul {
+            list-style-type: none;
+            padding: 0;
+        }
+
+        .sommaire li {
+            margin: 10px 0;
+        }
+
+        .sommaire a {
+            display: block;
+            text-decoration: none;
+            background-color: #00cc44;
+            color: white;
+            padding: 10px;
+            border-radius: 5px;
+            text-align: center;
+            transition: all 0.3s;
+        }
+
+        .sommaire a:hover {
+            background-color: #24b300;
+            transform: scale(1.05);
+        }
+
+        footer {
+            background-color: #011202;
+            color: white;
+            text-align: center;
+            padding: 15px 0;
+            width: 100%;
+            bottom: 0;
+            left: 0;
+        }
+
+        @media (max-width: 768px) {
+            .gallery {
+                gap: 10px;
+            }
+        }
+
+        @media (max-width: 480px) {
+            header {
+                height: 40vh;
+            }
+
+            header h1 {
+                font-size: 1.8rem;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>Bienvenue à Miami !!</h1>
+    </header>
+
+    <main>
+        <div class="sommaire">
+            <h2>Sommaire</h2>
+            <ul>
+                <li><a href="miami1.html">MIAMI BEACH</a></li>
+                <li><a href="keys.html">LES KEYS</a></li>
+                <li><a href="sportmiami.html">SPORT A MIAMI</a></li>
+                <li><a href="lifestyle.html">LIFESTYLE</a></li>
+            </ul>
+        </div>
+
+        <h2>L'histoire de Miami</h2>
+        <p>Miami, officiellement fondée en 1896, est l'une des rares grandes villes américaines à avoir été créée grâce à une femme, Julia Tuttle 
+            (1849-1898). Surnommée la "mère de Miami", elle a convaincu Henry Flagler, un magnat du chemin de fer, de prolonger sa ligne de chemin de fer 
+            jusqu'à Miami, ce qui a permis de relier la ville au reste du pays. Aujourd'hui, Miami est une ville dynamique et multiculturelle, 
+            connue pour son climat tropical, ses plages de sable fin, et son architecture Art déco.
+        </p>   
+        
+        <img src="images/Flag_of_Miami,_Florida.svg.png" alt="drapeau de Miami" width="300" height="200">
+        
+        <h2>La vie locale</h2>
+        <p>La vie à Miami est un mélange vibrant de cultures, de soleil et d’activités variées...</p>
+        
+        <h2>Une vidéo de Miami</h2>
+        <div class="video-container">
+            <iframe width="560" height="315" src="https://www.youtube.com/embed/ACYDmW2U2Rg" frameborder="0" allowfullscreen></iframe>
+        </div>
+    </main>
+
+    <section class="gallery">
+        <img src="images/YANN.jpg.jpg" alt="Une cabane de lifeguard à Miami beach">
+        <img src="images/miami downtown.webp" alt="Vue panoramique du centre-ville de Miami">
+        <img src="images/ocean drive.jpg" alt="Quartier art déco sur Ocean Drive">
+        <img src="images/fisher-island-3886376_1280.jpg" alt="Un coucher de soleil inoubliable sur Miami">
+    </section>
+
+    <footer>
+        <p>&copy; 2023 - Découvrir Miami</p>
+    </footer>
+    <script>
+        function updateClock() {
+            const now = new Date();
+            const timeString = now.toLocaleTimeString();
+            document.getElementById("clock").textContent = timeString;
+        }
+        setInterval(updateClock, 1000);
+    </script>
+    
+    <div id="clock" style="font-size: 20px; text-align: center; margin-top: 20px;"></div>
+
+</body>
+
+</html>

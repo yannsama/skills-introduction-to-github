@@ -1,0 +1,150 @@
+<!doctype html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Les Keys</title>
+    <style>
+        header {
+            position: relative;
+            /*pour positionner le texte par rapport à l'image*/
+            height: 300px;
+            /*hauteur de l'image*/
+            background-image: url('images/kw.jpg');
+            /*image de fond*/
+            background-size: cover;
+            /*  pour que l'image de fond couvre toute la surface de l'élément*/
+            background-position: center;
+            /*    pour centrer l'image de fond*/
+            display: flex;
+            /* pour aligner le texte au centre de l'image*/
+            justify-content: center;
+            /*pour aligner le texte au centre de l'image*/
+            align-items: center;
+            /*pour aligner le texte au centre de l'image*/
+        }
+
+        .header h1 {
+            color: rgb(255, 255, 255);
+            /*couleur du texte*/
+            z-index: 1;
+            /*pour que le texte soit au dessus de l'image*/
+            font-size: 100px;
+            /*taille du texte*/
+            ;
+        }
+        
+
+        body {
+            font-family: Arial, sans-serif; /*police du texte*/
+            background-color: #fdfefe;
+            margin: 10; /*pour enlever les marges par défaut*/
+            padding: 0;
+        }
+
+        h1 {
+            font-size: 100px;
+            color: rgb(253, 249, 247);
+            text-shadow: 2px 2px #1cefdd;
+        }
+
+        div h1 {
+            font-size: 2rem;
+            color: coral;
+            text-shadow: 2px 2px #1cefdd;
+        }
+
+        .gallery {
+            display: grid;
+
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 20px;
+            padding: 20px;
+        }
+
+        .gallery img {
+            width: 100%;
+            height: 300px;
+            border-radius: 10px;
+        }
+
+        footer {
+            background-color: #011202;
+            color: white;
+            text-align: center;
+            padding: 15px 0;
+            width: 100%;
+            bottom: 0;
+            left: 0;
+        }
+
+        button {
+            background-color: #fc7907;
+            color: rgb(19, 19, 19);
+            border-radius: 10px;
+            font-style: italic;
+            font-weight: bold;
+        }
+    </style>
+</head>
+
+<body>
+    <header>
+        <h1>Les Keys</h1>
+    </header>
+    <div class="content">
+        <h1>Les Keys, un archipel paradisiaque</h1>
+        <p>Les Keys de Floride : Un paradis tropical unique</p>
+
+        <p>Florida Keys sont un archipel de plus de 1 700 îles coralliennes qui s’étendent sur environ 180 km au sud de
+            la Floride continentale, entre l’océan Atlantique et le golfe du Mexique. Reliées par la célèbre Overseas
+            Highway (US-1), ces îles offrent des paysages spectaculaires, une atmosphère décontractée et une riche
+            biodiversité marine.</p>
+        <ul> Les principales îles des Keys :
+
+            <li> Largo – La porte d'entrée des Keys, réputée pour la plongée sous-marine et le John Pennekamp Coral Reef
+                State Park, le premier parc sous-marin des États-Unis.</li>
+            <li>Islamorada – La capitale mondiale de la pêche sportive, avec des eaux cristallines idéales pour la
+                plongée et le kayak.</li>
+            <li>Marathon – Connue pour ses plages familiales, le Seven Mile Bridge et le Turtle Hospital, un centre de
+                réhabilitation des tortues marines.</li>
+            <li>Big Pine Key & Lower Keys – Moins touristiques, ces îles offrent des paysages naturels préservés et le
+                National Key Deer Refuge, un habitat protégé du cerf des Keys.</li>
+            <li>Key West – La plus célèbre et la plus au sud des Keys, appréciée pour son ambiance bohème, ses couchers
+                de soleil à Mallory Square, et son histoire liée à Ernest Hemingway.
+            </li>
+        </ul>
+        <ul>Activités incontournables dans les Keys :
+
+            <li> Plongée et snorkeling : Explorer les récifs coralliens et épaves.</li>
+            <li>Pêche en haute mer : Islamorada et Key West sont des spots prisés.</li>
+            <li>Kayak et paddle : À travers les mangroves et eaux turquoise.</li>
+            <li>Observation de la faune : Dauphins, lamantins, oiseaux tropicaux et le cerf des Keys.</li>
+            <li>Dégustation de fruits de mer : Notamment la célèbre Key Lime Pie, tarte emblématique des Keys.</li>
+
+            <h3>Pourquoi visiter les Florida Keys ?</h3>
+
+
+            <li>Avec leur climat tropical, leurs paysages paradisiaques et leur ambiance relaxante, les Keys de Floride
+                sont une destination idéale pour les amateurs de nature, d'aventure et de farniente. Un véritable havre
+                de paix à seulement quelques heures de Miami !</li>
+    </div>
+    <div class="gallery">
+        <img src="images/chase-baker-LwPmzW65U4M-unsplash.jpg" alt="Key Largo">
+        <img src="images/christopher-osten-m7GlfExrTf8-unsplash(1).jpg" alt="Islamorada">
+        <img src="images/jametlene-reskp-oVUmFyST27s-unsplash.jpg" alt="Marathon">
+        <img src="images/hristina-satalova-PMM1SbiheFc-unsplash.jpg" alt="Big Pine Key">
+        <img src="images/rosanne-rapata-aCreUbGg1fg-unsplash.jpg" alt="Key West">
+    </div>
+
+
+    <footer>
+        <a href="miami.html"><button>home</button></a>
+        <a href="miami1.html"><button>Miami beach</button></a>
+        <a href="sportmiami.html"><button>Ville de sport</button></a>
+        <a href="lifestyle.html"><button>Lifestyle</button></a>
+
+        <p>&copy; 2023 - Découvrir Miami</p>
+    </footer>
+</body>
